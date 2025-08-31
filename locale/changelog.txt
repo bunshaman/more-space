@@ -1,0 +1,6 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 12 / 12 / 2024
+
+  Features:
+    - Added compatibility to all future modded planets. Individual settings are not added, however there is support there if a mod developer wants to add it.
